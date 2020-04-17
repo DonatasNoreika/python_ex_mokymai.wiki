@@ -58,7 +58,7 @@ Python mokymų medžiaga:
 [Atsakymai](https://github.com/robotautas/kursas/wiki/Requests-atsakymai)
 
 [JSON](https://github.com/robotautas/kursas/wiki/JSON)
-[JSON](https://github.com/robotautas/kursas/wiki/JSON-U%C5%BEduotys)
+[Užduotys](https://github.com/robotautas/kursas/wiki/JSON-U%C5%BEduotys)
 [Atsakymai](https://github.com/robotautas/kursas/wiki/JSON-Atsakymai)
 
 [API's naudojimas](https://github.com/robotautas/kursas/wiki/API's)
