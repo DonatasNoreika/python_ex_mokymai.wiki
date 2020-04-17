@@ -1,0 +1,1 @@
+© „Code Academy“, Donatas Noreika
