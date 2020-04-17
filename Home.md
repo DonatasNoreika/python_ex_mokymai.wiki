@@ -21,6 +21,8 @@ Python mokymų medžiaga:
 
 [Projektų kūrimas, modulių importavimas](https://github.com/DonatasNoreika/python1lygis/wiki/Projekto-k%C5%ABrimas,-moduli%C5%B3-import)
 
+[UNIT testų kūrimas](https://github.com/DonatasNoreika/python_ex_mokymai/blob/master/unit%20test%C5%B3%20k%C5%ABrimas.pdf)
+
 ## 3 diena (2020 05 15)
 
 [Grafinės sąsajos (GUI) kūrimas](https://github.com/DonatasNoreika/python1lygis/wiki/Grafin%C4%97s-s%C4%85sajos-(GUI)-k%C5%ABrimas)
