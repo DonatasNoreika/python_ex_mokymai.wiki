@@ -1,49 +1,37 @@
-[Papildomos užduotys](https://github.com/DonatasNoreika/python1lygis/wiki/Papildomos-u%C5%BEduotys)
-
-[Savo programos kūrimas (kurso pabaigai)](https://github.com/DonatasNoreika/python1lygis/wiki/Savo-programos-k%C5%ABrimas-(kurso-pabaigai))
-
-## 1 pamoka
+## 1 diena (2020 04 03)
 [Įžanga](https://github.com/DonatasNoreika/python1lygis/wiki/%C4%AE%C5%BEanga)
-
 [Kintamieji, if sąlyga](https://github.com/DonatasNoreika/python1lygis/wiki/Kintamieji,-if-s%C4%85lyga)
-
-## 2 pamoka
 [Masyvai, ciklai](https://github.com/DonatasNoreika/python1lygis/wiki/Masyvai,-ciklai)
-
-## 3 pamoka
 [Boolean, data, laikas, išimtys](https://github.com/DonatasNoreika/python1lygis/wiki/Boolean,-data,-laikas,-i%C5%A1imtys)
-
-## 4 pamoka
 [Funkcijos](https://github.com/DonatasNoreika/python1lygis/wiki/Funkcijos)
 
-## 5 pamoka
+## 2 diena (2020 04 17)
 [Objektinis programavimas (I dalis)](https://github.com/DonatasNoreika/python1lygis/wiki/Objektinis-programavimas-(I-dalis),-klas%C4%97s)
-
-## 6 pamoka
 [Objektinis programavimas (II dalis)](https://github.com/DonatasNoreika/python1lygis/wiki/Objektinis-programavimas-(II-dalis),-paveld%C4%97jimas)
-
-## 7 pamoka
 [Darbas su katalogais ir failais](https://github.com/DonatasNoreika/python1lygis/wiki/Darbas-su-katalogais-ir-failais)
-
-## 8 pamoka
 [Triukai su sąrašais](https://github.com/DonatasNoreika/python1lygis/wiki/Triukai-su-s%C4%85ra%C5%A1ais)
 
-## 9 pamoka
+## 3 diena (2020 05 15)
 [Projektų kūrimas, modulių importavimas](https://github.com/DonatasNoreika/python1lygis/wiki/Projekto-k%C5%ABrimas,-moduli%C5%B3-import)
-
-## 10 pamoka
 [Grafinės sąsajos (GUI) kūrimas](https://github.com/DonatasNoreika/python1lygis/wiki/Grafin%C4%97s-s%C4%85sajos-(GUI)-k%C5%ABrimas)
-
-## 11 pamoka
 [Virtualios aplinkos, paleidžiamieji failai](https://github.com/DonatasNoreika/python1lygis/wiki/Virtualios-aplinkos,-paleid%C5%BEiamieji-failai)
-
-## 12 pamoka
 [Duomenų bazės 1](https://github.com/DonatasNoreika/python1lygis/wiki/Duomen%C5%B3-baz%C4%97s)
-
-## 13 pamoka
 [Duomenų bazės 2 - SQLAlchemy ORM](https://github.com/DonatasNoreika/python1lygis/wiki/Duomen%C5%B3-baz%C4%97s-2)
 
-## 14 pamoka
+## 4 diena (2020 05 29)
+[NumPy arrays](https://github.com/robotautas/kursas/blob/master/NumPy/numpy.ipynb)
+[Užduotys](https://github.com/robotautas/kursas/blob/master/NumPy/Uzduotys.ipynb)
+[Atsakymai](https://github.com/robotautas/kursas/blob/master/NumPy/Atsakymai.ipynb)
+[Pandas I](https://github.com/robotautas/kursas/blob/master/Pandas/Pandas%201.ipynb)
+[Užduotys I](https://github.com/robotautas/kursas/blob/master/Pandas/pandas_uzduotys1.ipynb)
+[Atsakymai I](https://github.com/robotautas/kursas/blob/master/Pandas/pandas_atsakymai1.ipynb)
+[Pandas II](https://github.com/robotautas/kursas/blob/master/Pandas/Pandas_2.ipynb)
+[Užduotys II](https://github.com/robotautas/kursas/blob/master/Pandas/Pandas_uzduotys2.ipynb)
+[Atsakymai II](https://github.com/robotautas/kursas/blob/master/Pandas/Pandas_atsakymai_2.ipynb)
+[Pandas III](https://github.com/robotautas/kursas/blob/master/Pandas/Pandas_3.ipynb)
+[Užduotys III](https://github.com/robotautas/kursas/blob/master/Pandas/Pandas_uzduotys3.ipynb)
+[Atsakymai III](https://github.com/robotautas/kursas/blob/master/Pandas/Pandas_atsakymai3.ipynb)
+
 [Duomenų analizė, vizualizacija](https://github.com/DonatasNoreika/python1lygis/blob/master/pandas/Duomen%C5%B3_analiz%C4%97_vizualizacija.ipynb)
 
 ## 15 pamoka
