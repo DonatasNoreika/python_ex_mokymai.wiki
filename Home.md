@@ -19,8 +19,9 @@ Python mokymų medžiaga:
 
 [Triukai su sąrašais](https://github.com/DonatasNoreika/python1lygis/wiki/Triukai-su-s%C4%85ra%C5%A1ais)
 
-## 3 diena (2020 05 15)
 [Projektų kūrimas, modulių importavimas](https://github.com/DonatasNoreika/python1lygis/wiki/Projekto-k%C5%ABrimas,-moduli%C5%B3-import)
+
+## 3 diena (2020 05 15)
 
 [Grafinės sąsajos (GUI) kūrimas](https://github.com/DonatasNoreika/python1lygis/wiki/Grafin%C4%97s-s%C4%85sajos-(GUI)-k%C5%ABrimas)
 
@@ -47,11 +48,23 @@ Python mokymų medžiaga:
 [Užduotys III](https://github.com/robotautas/kursas/blob/master/Pandas/Pandas_uzduotys3.ipynb)
 [Atsakymai III](https://github.com/robotautas/kursas/blob/master/Pandas/Pandas_atsakymai3.ipynb)
 
-[Duomenų analizė, vizualizacija](https://github.com/DonatasNoreika/python1lygis/blob/master/pandas/Duomen%C5%B3_analiz%C4%97_vizualizacija.ipynb)
+[Seaborn](https://github.com/robotautas/kursas/blob/master/Seaborn/Seaborn.ipynb)
+[Užduotys](https://github.com/robotautas/kursas/blob/master/Seaborn/seaborn_uzduotys.ipynb)
+[Atsakymai](https://github.com/robotautas/kursas/blob/master/Seaborn/seaborn_atsakymai.ipynb)
 
-## 15 pamoka
-[Loginimas](https://github.com/DonatasNoreika/python1lygis/wiki/Loginimas)
+## 5 diena (2020 06 12)
+[Requests](https://github.com/robotautas/kursas/wiki/Requests)
+[Užduotys](https://github.com/robotautas/kursas/wiki/Requests-u%C5%BEduotys)
+[Atsakymai](https://github.com/robotautas/kursas/wiki/Requests-atsakymai)
 
-## 16 pamoka
+[JSON](https://github.com/robotautas/kursas/wiki/JSON)
+[JSON](https://github.com/robotautas/kursas/wiki/JSON-U%C5%BEduotys)
+[Atsakymai](https://github.com/robotautas/kursas/wiki/JSON-Atsakymai)
+
+[API's naudojimas](https://github.com/robotautas/kursas/wiki/API's)
+[Užduotys](https://github.com/robotautas/kursas/wiki/API's-u%C5%BEduotys)
+[Atsakymai](https://github.com/robotautas/kursas/wiki/API's-atsakymai)
+
 [WEB vartotojo sąsajos kūrimas (su Flask)](https://github.com/DonatasNoreika/Python-pamokos/wiki/Flask-(%C4%AF%C5%BEanga))
 
+[REST API kūrimas](https://github.com/DonatasNoreika/Python-pamokos/wiki/REST-API-k%C5%ABrimas)
