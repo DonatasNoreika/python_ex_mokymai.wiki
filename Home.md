@@ -64,16 +64,18 @@ Python mokymų medžiaga:
 [Užduotys](https://github.com/robotautas/kursas/blob/master/Seaborn/seaborn_uzduotys.ipynb)
 [Atsakymai](https://github.com/robotautas/kursas/blob/master/Seaborn/seaborn_atsakymai.ipynb)
 
-**Mašininis mokymąsis**
-* [Tiesinės regresijos modelis](https://github.com/robotautas/kursas/blob/master/Machine%20Learning/linear_regression.ipynb)
-* [Užduotis](https://github.com/robotautas/kursas/blob/master/Machine%20Learning/linear_regression__uzduotis.ipynb)
-* [Atsakymas](https://github.com/robotautas/kursas/blob/master/Machine%20Learning/linear_regression_atsakymas.ipynb)
-* [Modeliai - klasifikatoriai](https://github.com/robotautas/kursas/blob/master/Machine%20Learning/logistical_regression.ipynb)
-* [Užduotis](https://github.com/robotautas/kursas/blob/master/Machine%20Learning/klasifikatoriai_uzduotis.ipynb)
-* [Atsakymas](https://github.com/robotautas/kursas/blob/master/Machine%20Learning/klasifikatoriai_atsakymas.ipynb)
-* [Modeliai praktikoje](https://github.com/robotautas/kursas/blob/master/Machine%20Learning/modelio_naudojimas.ipynb)
-* [Užduotis](https://github.com/robotautas/kursas/wiki/ML-Praktikoje-U%C5%BEduotis)
-* [Atsakymas (kodas su komentarais)](https://github.com/robotautas/kursas/tree/master/Machine%20Learning/ML_flask)
+### Mašininis mokymasis
+[Tiesinės regresijos modelis](https://github.com/robotautas/kursas/blob/master/Machine%20Learning/linear_regression.ipynb)
+[Užduotis](https://github.com/robotautas/kursas/blob/master/Machine%20Learning/linear_regression__uzduotis.ipynb)
+[Atsakymas](https://github.com/robotautas/kursas/blob/master/Machine%20Learning/linear_regression_atsakymas.ipynb)
+
+[Modeliai - klasifikatoriai](https://github.com/robotautas/kursas/blob/master/Machine%20Learning/logistical_regression.ipynb)
+[Užduotis](https://github.com/robotautas/kursas/blob/master/Machine%20Learning/klasifikatoriai_uzduotis.ipynb)
+[Atsakymas](https://github.com/robotautas/kursas/blob/master/Machine%20Learning/klasifikatoriai_atsakymas.ipynb)
+
+[Modeliai praktikoje](https://github.com/robotautas/kursas/blob/master/Machine%20Learning/modelio_naudojimas.ipynb)
+[Užduotis](https://github.com/robotautas/kursas/wiki/ML-Praktikoje-U%C5%BEduotis)
+[Atsakymas (kodas su komentarais)](https://github.com/robotautas/kursas/tree/master/Machine%20Learning/ML_flask)
 
 ## 5 diena (2020 06 12)
 [Requests](https://github.com/robotautas/kursas/wiki/Requests)
