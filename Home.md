@@ -66,7 +66,8 @@ Python mokymų medžiaga:
 
 [Informacijos traukimas iš interneto (WEB Scraping)](https://github.com/DonatasNoreika/Python-pamokos/wiki/Web-Scraping)
 
-Mašininis mokymasis
+Mašininis mokymasis:
+
 [Tiesinės regresijos modelis](https://github.com/robotautas/kursas/blob/master/Machine%20Learning/linear_regression.ipynb)
 [Užduotis](https://github.com/robotautas/kursas/blob/master/Machine%20Learning/linear_regression__uzduotis.ipynb)
 [Atsakymas](https://github.com/robotautas/kursas/blob/master/Machine%20Learning/linear_regression_atsakymas.ipynb)
