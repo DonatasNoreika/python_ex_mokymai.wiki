@@ -64,7 +64,9 @@ Python mokymų medžiaga:
 [Užduotys](https://github.com/robotautas/kursas/blob/master/Seaborn/seaborn_uzduotys.ipynb)
 [Atsakymai](https://github.com/robotautas/kursas/blob/master/Seaborn/seaborn_atsakymai.ipynb)
 
-### Mašininis mokymasis
+[Informacijos traukimas iš interneto (WEB Scraping)](https://github.com/DonatasNoreika/Python-pamokos/wiki/Web-Scraping)
+
+Mašininis mokymasis
 [Tiesinės regresijos modelis](https://github.com/robotautas/kursas/blob/master/Machine%20Learning/linear_regression.ipynb)
 [Užduotis](https://github.com/robotautas/kursas/blob/master/Machine%20Learning/linear_regression__uzduotis.ipynb)
 [Atsakymas](https://github.com/robotautas/kursas/blob/master/Machine%20Learning/linear_regression_atsakymas.ipynb)
