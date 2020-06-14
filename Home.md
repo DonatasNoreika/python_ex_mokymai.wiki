@@ -33,7 +33,7 @@ Python mokymų medžiaga:
 
 [Duomenų bazės 2 - SQLAlchemy ORM](https://github.com/DonatasNoreika/python1lygis/wiki/Duomen%C5%B3-baz%C4%97s-2)
 
-[Flask](https://github.com/DonatasNoreika/Python-pamokos/wiki/Flask-(%C4%AF%C5%BEanga))
+[WEB vartotojo sąsajos kūrimas (su Flask)](https://github.com/DonatasNoreika/Python-pamokos/wiki/Flask-(%C4%AF%C5%BEanga))
 
 [Regex I](https://github.com/robotautas/kursas/wiki/Regex-I)
 [Regex I užduotys](https://github.com/robotautas/kursas/wiki/Regex-I-u%C5%BEduotys)
@@ -93,6 +93,5 @@ Mašininis mokymasis:
 [Užduotys](https://github.com/robotautas/kursas/wiki/API's-u%C5%BEduotys)
 [Atsakymai](https://github.com/robotautas/kursas/wiki/API's-atsakymai)
 
-[WEB vartotojo sąsajos kūrimas (su Flask)](https://github.com/DonatasNoreika/Python-pamokos/wiki/Flask-(%C4%AF%C5%BEanga))
 
 [REST API kūrimas](https://github.com/DonatasNoreika/Python-pamokos/wiki/REST-API-k%C5%ABrimas)
