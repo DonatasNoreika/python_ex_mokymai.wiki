@@ -93,5 +93,8 @@ Mašininis mokymasis:
 [Užduotys](https://github.com/robotautas/kursas/wiki/API's-u%C5%BEduotys)
 [Atsakymai](https://github.com/robotautas/kursas/wiki/API's-atsakymai)
 
-
 [REST API kūrimas](https://github.com/DonatasNoreika/Python-pamokos/wiki/REST-API-k%C5%ABrimas)
+
+[DB 1](https://drive.google.com/drive/folders/1APFyjmrSK44StoB3ppZ0CqvO9Mfysry5?usp=sharing)
+[DB 2](https://drive.google.com/drive/folders/1gHdkHhPti0Kwh6bDFEVV0Gg7lufg1jGD?usp=sharing)
+[DB 3](https://drive.google.com/drive/folders/1hTPLJLG9raV5wr7vDhsZoRnuK7el6gm3?usp=sharing)
